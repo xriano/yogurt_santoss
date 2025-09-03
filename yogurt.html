@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yogurt</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .navbar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      background: #639df4;
+      padding: 15px;
+      border-radius: 0 0 15px 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar button {
+      background: rgb(57, 131, 221);
+      color: #eeeeee;
+      border: 2px solid #ffffff;
+      padding: 10px 20px;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .navbar button:hover {
+      background: #3967c9;
+      color: white;
+      transform: translateY(-2px);
+    }
+
+    .hidden-section {
+      display: none;
+      margin-top: 20px;
+      padding: 20px;
+      background: #f9f9f9;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .hidden-section.active {
+      display: block;
+    }
+
+    .head {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .head img {
+      max-height: 60px;
+      height: auto;
+      width: auto;
+      object-fit: contain;
+      border: none;
+      background: transparent;
+    }
+  </style>
+</head>
+<body>
+  <header class="head">
+    <img src="Captura de pantalla 2025-09-03 144505.png" alt="Logo Yogurt Santos" />
+    <div class="logo">
+      <h1>Yogurt SANTOS</h1>
+    </div>
+  </header>
+
+  <!-- 🔹 Nueva barra de navegación -->
+  <nav class="navbar">
+    <button onclick="showTab('inicio')">Inicio</button>
+    <button onclick="showTab('productos')">Productos</button>
+    <button onclick="showTab('empresa')">Nuestra Empresa</button>
+  </nav>
+
+  <main>
+    <!-- 🔹 Sección Inicio -->
+    <section id="inicio" class="hidden-section active">
+      <h2 class="title">Del campo a tu mesa</h2>
+      <div class="section-image" style="width:100%; display:flex; justify-content:center;">
+        <img src="Captura de pantalla 2025-09-03 105139.png" alt="Yogurt principal" style="width:80%; max-width:700px; height:auto; display:block;" />
+      </div>
+      <p>
+        Somos una empresa colombiana dedicada a la producción de yogurt natural y de sabores, 
+        comprometida con la calidad y el bienestar de nuestros clientes. Aportando lo mejor del campo Colombiano a tu mesa. 
+      </p>
+    </section>
+
+  <!-- 🔹 Sección Productos -->
+<section id="productos" class="content catalogo hidden-section">
+  <h2 class="title">Nuestros Productos</h2>
+
+  <!-- Yogurt Griego -->
+  <h3 class="subtitle">Yogurt Griego</h3>
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="IMG_7398 (1).JPEG.jpg" alt="Yogurt Griego Natural">
+      <h4>Griego Natural</h4>
+      <p>Yogurt cremoso sin azúcar, ideal para recetas o consumir solo.</p>
+    </div>
+    <div class="product-card">
+      <img src="Captura de pantalla 2025-09-03 143406.png" alt="Yogurt Griego con Miel">
+      <h4>Yogurt natural de frutas</h4>
+      <p>Endulzado naturalmente con miel orgánica colombiana.</p>
+    </div>
+  </div>
+
+  <!-- Yogurt Natural con Frutas -->
+  <h3 class="subtitle">Nueva linea de yogurt Griego </h3>
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="Captura de pantalla 2025-09-03 105224.png" alt="Yogurt de Fresa">
+      <h4>Yogurt Griego Zarzamora</h4>
+      <p>Yogurt natural con trozos de fresa fresca, sin colorantes.</p>
+    </div>
+    <div class="product-card">
+      <img src="Captura de pantalla 2025-09-03 105235.png" alt="Yogurt de Mora">
+      <h4>Yogurt Griego Maracuya</h4>
+      <p>Yogurt artesanal con mora silvestre, fuente de antioxidantes.</p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- 🔹 Sección Empresa -->
+    <section id="empresa" class="hidden-section">
+      <h2 class="title">Nuestra empresa</h2>
+      <div class="section-image">
+        <img src="Captura de pantalla 2025-09-03 105210.png" alt="Yogurt principal" />
+      </div>
+      <p>
+        Somos una Micro empresa productora de yogurt artesanal, enfocada en brindar frescura y nutrición a nuestros clientes 🌱
+      </p>
+    </section>
+  </main>
+
+  <section class="content mapa">
+    <h2 class="title">📍 Encuéntranos</h2>
+    <p>
+      Visítanos en nuestra sede principal en Villapinzón, Cundinamarca.  
+      ¡Estamos siempre listos para atenderte con lo mejor del campo colombiano! 🌱
+    </p>
+    <div class="map-container">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1986.643145212345!2d-73.601600761259!3d5.217641499526841!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4023ab63acd39b%3A0x18819fd635889494!2sCl.%204%20%23%2011-15%2C%20Villapinz%C3%B3n%2C%20Cundinamarca!5e0!3m2!1ses!2sco!4v1756915545943!5m2!1ses!2sco"
+        width="100%" 
+        height="400" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+
+   <!-- 🔹 Sección de Contacto -->
+<section id="contacto" class="contact-section">
+  <h2 class="contact-title">Contáctanos</h2>
+  <ul class="contact-info">
+    <li>📞 Teléfono 1: <a href="tel:+573133856417">313 3856417</a></li>
+    <li>📞 Teléfono 2: <a href="tel:+573004948945">300 4948945</a></li>
+    <li>📧 Email: <a href="mailto:yogurthsantos@gmail.com">yogurthsantos@gmail.com</a></li>
+    <li>📍 Dirección: Cl. 4 # 11-15, Villapinzón, Cundinamarca</li>
+    <li>📱 WhatsApp: <a href="https://wa.me/573133856417" target="_blank">Enviar mensaje</a></li>
+    <li>📸 Instagram: <a href="https://www.instagram.com/yogurth_santos?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">@yogurthsantos</a></li>
+  </ul>
+</section>
+
+  <footer class="footer">
+    <p>© 2025 Yogurt SANTOS. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    // 🔹 Función para mostrar pestañas
+    function showTab(tabId) {
+      document.querySelectorAll('.hidden-section').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById(tabId).classList.add('active');
+    }
+  </script>
+</body>
+</html>
+
+
+

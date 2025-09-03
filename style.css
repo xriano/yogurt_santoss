@@ -1,0 +1,14 @@
+/* Sección de contactos con fondo distinto */
+.content.contactos {
+	background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+	color: #222;
+}
+.content.contactos ul {
+	background: transparent;
+	padding: 0;
+	list-style: none;
+	font-size: 18px;
+}
+.content.contactos li {
+	margin-bottom: 10px;
+}
